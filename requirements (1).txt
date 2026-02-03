@@ -1,0 +1,4 @@
+gradio[mcp]>=5.9.0
+openai
+ddgs
+pillow
